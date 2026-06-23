@@ -1,0 +1,13 @@
+# Whisper 模型体积大（500MB+），不进 git；用 install.sh 下载
+models/*.bin
+models/*.gguf
+
+# Python
+__pycache__/
+*.pyc
+
+# 临时/系统
+*.wav
+*.m4a
+*.tmp
+.DS_Store
